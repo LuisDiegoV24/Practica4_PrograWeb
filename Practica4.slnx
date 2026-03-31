@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Practica4.BLL/Practica4.BLL.csproj" />
+  <Project Path="Practica4.DAL/Practica4.DAL.csproj" />
+  <Project Path="Practica4.Web/Practica4.Web.csproj" Id="5b60a61f-f966-4b47-b383-8a0942ec1ec2" />
+  <Project Path="Practica4/Practica4.csproj" />
+</Solution>
